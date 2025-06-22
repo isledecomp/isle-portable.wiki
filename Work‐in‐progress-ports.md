@@ -1,0 +1,9 @@
+The goal of `isle-portable` is to provide a code base that can be deployed to as many platforms as possible. As such, we strongly encourage that all ports should be upstreamed into `isle-portable`.
+
+The following is a list of ports that are known to be work-in-progress. We do not endorse or otherwise support these works. For information on their status, please refer to the repository and/or inquire in the [Matrix](https://matrix.to/#/#isledecomp:matrix.org) chat.
+
+| Platform | Repository |
+|----------|----------|
+| PSP | https://github.com/VoxelTek/isle-portable/tree/psp  |
+| Nintendo 3DS | https://github.com/ItzSwirlz/isle-portable/tree/3ds |
+| PowerPC |https://github.com/WamWooWam/isle-portable |
