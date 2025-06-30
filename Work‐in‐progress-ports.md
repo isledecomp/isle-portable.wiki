@@ -7,4 +7,4 @@ The following is a list of ports that are known to be work-in-progress. We do no
 | PSP | https://github.com/VoxelTek/isle-portable/tree/psp  |
 | Nintendo 3DS | https://github.com/ItzSwirlz/isle-portable/tree/3ds |
 | PowerPC |https://github.com/WamWooWam/isle-portable |
-| PSP Vita | https://github.com/olebeck/isle-portable-vita/ |
+| PS Vita | https://github.com/olebeck/isle-portable-vita/ |
