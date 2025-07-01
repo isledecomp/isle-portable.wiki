@@ -1,4 +1,4 @@
-# Using Docker
+# Emscripten
 
 Prerequisites:
 
