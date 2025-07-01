@@ -3,7 +3,7 @@
 Prerequisites:
 
 1) Docker is installed
-2) A copy of the game files (ISO) is present
+2) A copy of the game files (mounted ISO) is present
 
 The following command will set up the web port. Make sure to replace `/path/to/iso` with the path to the game's files:
 
