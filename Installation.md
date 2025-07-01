@@ -1,4 +1,4 @@
-# Emscripten
+# Web port (Emscripten)
 
 Prerequisites:
 
