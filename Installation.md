@@ -13,4 +13,4 @@ docker run -p 6931:6931 \
            ghcr.io/isledecomp/isle-portable-emscripten:master
 ```
 
-This will instantiate the Emscripten port. Open http://localhost:6931 in your browser to play the game.
+Open http://localhost:6931 in your browser to play the game.
