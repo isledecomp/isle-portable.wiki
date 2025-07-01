@@ -14,3 +14,5 @@ docker run -p 6931:6931 \
 ```
 
 Open http://localhost:6931 in your browser to play the game.
+
+Please note that this setup is primarily intended for local play. If you intend to host this publically on the Internet, be sure to set up a web server ready for production (handling SSL etc).
