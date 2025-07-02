@@ -17,6 +17,12 @@ Open http://localhost:6931 in your browser to play the game.
 
 Please note that this setup is primarily intended for local play. If you intend to host this publically on the Internet, be sure to set up a web server ready for production (handling SSL etc).
 
+Using HTTPS may be necessary even in a local network if the server is not accessed through `localhost`. [Here is an example](https://github.com/isledecomp/isle-portable/tree/master/docker/emscripten/ssl_example) using Docker Compose to set up the service together with a SSL-enabled reverse proxy:
+
+`ASSETS_PATH=/path/to/iso docker compose up`
+
+This should allow you to open https://localhost:6932 in your browser. You may have to skip possible security warnings.
+
 # 3DS Family Port
 Prerequisites:
 1) Device is running custom firmware (Luma3DS)
