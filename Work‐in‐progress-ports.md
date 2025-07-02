@@ -4,7 +4,7 @@ The following is a list of ports that are known to be work-in-progress. We do no
 
 | Platform | Repository |
 |----------|----------|
-| PSP | https://github.com/VoxelTek/isle-psp |
+| PSP | https://github.com/VoxelTek/isle-psp/tree/psp |
 | PowerPC |https://github.com/WamWooWam/isle-portable |
 | PS Vita | https://github.com/olebeck/isle-portable-vita/ |
 | ESP32 | https://github.com/danct12/isle-esp32 |
