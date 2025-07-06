@@ -106,3 +106,52 @@ Your SD card should have a tree like this:
 </details>
 
 Open "LEGO Island" in the Homebrew Launcher to play the game.
+
+# Xbox One/Series X|S
+
+Prerequisites:
+1) Xbox with Dev mode enabled, and Remote Access enabled [(Guide, Proceed through "ACCESSING THE XBOX DEVICE PORTAL")](https://www.reddit.com/r/XboxRetailHomebrew/comments/1ktgw97/guide_how_to_activate_dev_mode_and_install_uwp/)
+2) A PC that can connect to Xbox using SMB(like Windows or macOS, for Linux install samba) and is connected to the same network as Xbox
+3) Game files
+
+Installation:
+1) Open Xbox Device Portal on your browser(Check bottom-right panel on your Xbox for address).
+  - It might warn you about unencrypted connection, ignore it.
+
+![How to find Xbox Device Portal address](https://github.com/user-attachments/assets/9ecf6742-9bc9-468a-936e-36615285017b)
+
+2) On "My games & apps" section, press "Add" button.
+
+<img src="https://github.com/user-attachments/assets/e3b0bbfe-2e86-441b-aca5-d78b033d6a04" width="360">
+
+3) Drag & Drop(or choose) `isle_0.1.0.0_x64.msix` file and click "Next".
+
+<img src="https://github.com/user-attachments/assets/841c64d9-23cd-4d4d-9554-182f5414d208" width="480">
+
+4) When it asks for dependencies, drag & drop(or choose) `Microsoft.VCLibs.x64.14.00.appx` file located in `Dependencies/x64/` and click "Start".
+
+<img src="https://github.com/user-attachments/assets/8e314992-2ee7-43b5-ac90-af040d224f43" width="480">
+
+5) Navigate to "File Explorer" menu on the left.
+
+<img src="https://github.com/user-attachments/assets/f06bb075-f833-403c-8da3-7973ba0d3439" height="480">
+
+6) Click "Browse" button on the right.
+
+![](https://github.com/user-attachments/assets/8d85968d-b733-4529-98cc-f3adb12f0bc2)
+
+7) Connect to Xbox via SMB. On Windows follow the guide on the screen, on macOS use Finder(Cmd + K to open connect dialog, type `smb://<YOUR_XBOX_IP_HERE>/DevelopmentFiles` and for credentials follow the guide)
+
+<img src="https://github.com/user-attachments/assets/5c36b314-7fcd-4f15-a350-d9fb2fcd0539" width="640">
+
+8) Make a new folder called `isle` in root.
+
+<img src="https://github.com/user-attachments/assets/67e5faa2-c92b-4022-9cbd-fad196f114ba" width="640">
+
+9) Inside the folder, copy the `/Lego` and `/DATA/disk/LEGO` folders from the ISO. (you want to merge the two directories).
+
+<img src="https://github.com/user-attachments/assets/d44f3c06-a565-4ee9-819c-ac714c72da4b" width="640">
+
+10) Congratulations! You're ready to play LEGO Island on your Xbox!
+
+Config file can be accessed in `LocalAppData/LEGO Island/LocalState/isledecomp/isle/isle.ini`.
