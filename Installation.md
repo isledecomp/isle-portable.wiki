@@ -153,5 +153,6 @@ Installation:
 <img src="https://github.com/user-attachments/assets/d44f3c06-a565-4ee9-819c-ac714c72da4b" width="640">
 
 10) Congratulations! You're ready to play LEGO Island on your Xbox!
+You don't need to uninstall the game when update, just proceed through number 4 and you're good to go!
 
 Config file can be accessed in `LocalAppData/LEGO Island/LocalState/isledecomp/isle/isle.ini`.
