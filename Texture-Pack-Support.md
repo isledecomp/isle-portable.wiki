@@ -1,5 +1,3 @@
-# Texture Pack Support
-
 **isle-portable** supports custom texture packs via its built-in texture loader, making it easy to enhance the visuals of *LEGO Island* with high-res textures.
 
 ## How to Use a Texture Pack
