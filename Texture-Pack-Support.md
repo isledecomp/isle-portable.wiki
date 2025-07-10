@@ -22,6 +22,9 @@ The texture loader supports:
 
 This allows for detailed and flexible texture replacements with proper transparency and efficient loading.
 
+Here is a full list of the names of textures that the game uses: 
+[texture-names.txt](https://github.com/user-attachments/files/21167027/texture-names.txt)
+
 ## Example Screenshots
 [![Road and Cliffs Preview](https://github.com/user-attachments/assets/85f2824d-086d-4923-b4ca-4e44c8883fd5)](https://github.com/user-attachments/assets/85f2824d-086d-4923-b4ca-4e44c8883fd5)
 
