@@ -156,3 +156,17 @@ Installation:
 You don't need to uninstall the game when update, just proceed through number 4 and you're good to go!
 
 Config file can be accessed in `LocalAppData/LEGO Island/LocalState/isledecomp/isle/isle.ini`.
+
+# iOS
+
+Prerequisites:
+1) An iOS/iPadOS Device
+2) AltStore, Sideloadly or other kind of sideload program
+3) Game files
+
+Installation:
+1) Sideload the app and open once.
+2) Open `Files` app. Go to `Browse` -> `On My iPhone` -> `Isle Portable`. Here you can see the config and folder `isle`.
+3) Go to `isle`. Inside the folder, copy the `/Lego` and `/DATA/disk/LEGO` folders from the ISO. (you want to merge the two directories).
+4) That's it! Enjoy playing LEGO Island on your iDevice!
+You don't need to reinstall assets when update, but you do need to remove and regenerate(or edit) `isle.ini`.
