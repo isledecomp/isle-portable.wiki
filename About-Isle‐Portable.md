@@ -1,5 +1,3 @@
-# Isle-Portable
-
 **A portable version of LEGO Island (1997)**
 
 This project is a portable reimplementation of *LEGO Island* based on the decompilation initiative. Our primary goal is to transform the codebase for platform independence, improving compatibility across diverse systems while preserving the original game experience as faithfully as possible.
