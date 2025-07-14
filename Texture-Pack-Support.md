@@ -5,14 +5,12 @@
 1. Extract the texture pack (e.g., [lego-island-hd-textures-part1.zip](https://github.com/user-attachments/files/21166509/lego-island-hd-textures-part1.zip), 
 [lego-island-hd-textures-part2.zip](https://github.com/user-attachments/files/21201927/lego-island-hd-textures-part2.zip), and 
 [lego-island-hd-textures-part3.zip](https://github.com/user-attachments/files/21207676/lego-island-hd-textures-part3.zip)
-
 ) and place the `textures` folder in your `diskpath` directory.  
 2. Enable the texture loader by adding the following to your `isle.ini` file:
-
-    ```ini
-    [extensions]
-    texture loader = "true"
-    ```
+```ini
+[extensions]
+texture loader = "true"
+```
 
 Once set up, the game will use the textures from the `textures` folder in place of the original ones.
 
