@@ -3,7 +3,8 @@
 ## How to Use a Texture Pack
 
 1. Extract the texture pack (e.g., 
-[lego-island-hd-textures-7.15.zip](https://github.com/user-attachments/files/21224661/lego-island-hd-textures-7.15.zip)
+[lego-island-hd-textures-7.19.zip](https://github.com/user-attachments/files/21328688/lego-island-hd-textures-7.19.zip)
+
 
 ) and place the `textures` folder in your `diskpath` directory.  
 2. Enable the texture loader by adding the following to your `isle.ini` file:
