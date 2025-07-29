@@ -1,7 +1,5 @@
 # Desktop (Windows, Mac, Linux)
 ## Pre-built
-The installation process for the desktop modes is largely the same, outside of some minor differences.
-
 ### Prerequisites:
 * A copy of the game's files (likely `LEGO_ISLANDI.ISO`)
 * A compatible desktop platform, one of:
