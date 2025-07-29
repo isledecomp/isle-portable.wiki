@@ -1,3 +1,47 @@
+# Desktop (Windows, Mac, Linux)
+## Pre-built
+The installation process for the desktop modes is largely the same, outside of some minor differences.
+
+### Prerequisites:
+* A copy of the game's files (likely `LEGO_ISLANDI.ISO`)
+* A compatible desktop platform, one of:
+  * Windows ([x64](https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip) or [ARM64](https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip))
+  * Linux ([x64](https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz))
+  * macOS ([ARM64](https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg))
+
+1. Download the latest CI build for your platform from the Releases page.
+2. Extract the contents of the download to a location of your choosing.
+3. If you haven't already, extract the contents of `LEGO_ISLAND.ISO` to a location of your choosing. This can be anywhere, however it is recommended to put it in a folder alongside the game executable.
+4. Run `isle-config`. For Windows users, this will be named `isle-config.exe`.
+5. In `isle-config`, navigate to the `Game` tab.
+6. Set `Data Path` to the directory you extracted `LEGO_ISLANDI.ISO` to. This directory should contain all the original LEGO Island files, including the `DATA` folder.
+7. Set any additional settings using the config tool.
+8. Save your changes either with `Save and Exit` or `Save and Launch`.
+9. You can now run the game by simply executing `isle` (or `isle.exe`).
+
+## Build from source
+
+### Prerequisites:
+* A copy of the game's files (likely `LEGO_ISLANDI.ISO`)
+* Git
+* CMake
+
+The process for building `isle-portable` is much like that of a regular CMake project.
+```sh
+git clone --recursive https://github.com/isledecomp/isle-portable.git
+cd isle-portable
+mkdir build && cd build
+cmake ..
+cmake --build . --parallel
+```
+After the build process is complete, follow along from step 2 in [the instructions above](https://github.com/isledecomp/isle-portable/wiki/Installation#pre-built).
+
+Alternatively, if you would prefer to use pre-installed versions of SDL3 and iniparser;
+```
+cmake .. -DDOWNLOAD_DEPENDENCIES=OFF
+```
+
+
 # Web port (Emscripten)
 
 Prerequisites:
