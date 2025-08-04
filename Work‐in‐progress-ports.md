@@ -9,4 +9,5 @@ The following is a list of ports that are known to be work-in-progress. We do no
 | PS2 | https://github.com/VoxelTek/isle-portable/tree/ps2 |
 | PSP | https://github.com/VoxelTek/isle-portable/tree/psp |
 | PS Vita | https://github.com/olebeck/isle-portable-vita/ |
+| SPARC | https://github.com/mssc89/isle-sparc |
 | Xbox | https://github.com/VoxelTek/isle-portable/tree/xbox |
