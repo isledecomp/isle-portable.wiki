@@ -29,8 +29,9 @@ If you want to contribute or help port to new platforms, please see the [CONTRIB
 
 ## Navigation
 
-- [Installation](https://github.com/isledecomp/isle-portable/wiki/Installation): Setup instructions for various platforms 
-- [Texture Pack Support](https://github.com/isledecomp/isle-portable/wiki/Texture-Pack-Support): How to add HD textures and mod visuals 
+- [Installation](https://github.com/isledecomp/isle-portable/wiki/Installation): Setup instructions for various platforms
+- [Texture Pack Support](https://github.com/isledecomp/isle-portable/wiki/Texture-Pack-Support): How to add HD textures and mod visuals
+- [Custom Assets Support](https://github.com/isledecomp/isle-portable/wiki/Custom-Assets-Support): How to add custom asset packs 
 - [Work-in-progress Ports](https://github.com/isledecomp/isle-portable/wiki/Work%E2%80%90in%E2%80%90progress-ports): Ongoing port efforts and experimental builds
 
 ---
