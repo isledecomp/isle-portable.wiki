@@ -1,4 +1,4 @@
-**isle-portable** supports custom asset packs via its built-in SI loader, making it possible to add or change backgrounds, music, animation and more.
+**isle-portable** supports custom asset packs via its built-in SI loader, making it possible to add or change backgrounds, music, animations and more.
 
 ## How to Use a custom asset pack
 
