@@ -2,7 +2,7 @@
 
 ## How to Use a custom asset pack
 
-Currently, `isle-portable` provides a pre-built set of assets. It is possible to create your own, however tooling for this is limited in functionality at this time.
+Currently, `isle-portable` provides a pre-built set of assets. It is possible to create your own, however tooling for this is limited in functionality at this time and there's no documentation yet.
 
 1. Obtain asset packs (e.g., 
 [isle-assets.zip](https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-assets.zip)) and place the SI files in a destination of your choice.
