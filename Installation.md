@@ -1,6 +1,6 @@
 # Desktop (Windows, Mac, Linux)
 ## Pre-built
-### Prerequisites:
+### Prerequisites
 * A copy of the game's files (likely `LEGO_ISLANDI.ISO`)
 * A compatible desktop platform, one of:
   * Windows ([x64](https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip) or [ARM64](https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip))
@@ -19,7 +19,7 @@
 
 ## Build from source
 
-### Prerequisites:
+### Prerequisites
 * A copy of the game's files (likely `LEGO_ISLANDI.ISO`)
 * Git
 * CMake
