@@ -75,7 +75,7 @@ Prerequisites:
 Installation:
 1) Copy the `isle.3dsx` file to the `3ds` folder on the root of your SD card.
 2) Next, in the `3ds` folder on the root of your SD card, make a new folder named `isle`.
-3) Copy the `/Lego` and `/DATA/disk/LEGO` folders from the mounted ISO to the `isle` folder (you want to merge the two directories). All the game files should be in `sd:/isle/LEGO`.
+3) Copy the `/Lego` and `/DATA/disk/LEGO` folders from the mounted ISO to the `isle` folder (you want to merge the two directories). All the game files should be in `sd:/3ds/isle/LEGO`.
 
 Your SD card should have a tree like this:
 <details>
