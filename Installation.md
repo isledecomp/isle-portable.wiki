@@ -212,3 +212,16 @@ Installation:
 3) Go to `isle`. Inside the folder, copy the `/Lego` and `/DATA/disk/LEGO` folders from the ISO. (you want to merge the two directories).
 4) That's it! Enjoy playing LEGO Island on your iDevice!
 You don't need to reinstall assets when update, but you do need to remove and regenerate(or edit) `isle.ini`.
+
+# Android
+
+Prerequisites:
+1) An Android Device
+2) A PC or file explorer app capable of writing to `Internal Storage/Android/data` (Android 11 or higher require specific file explorer apps, while lower Android versions can use any)
+3) Game files
+
+Installation:
+1) Download and install `isle.apk` and open once.
+2) Go to `Internal Storage/Android/data/org.legoisland.isle/files` either in the file explorer app or on PC
+3) Copy the `Lego` and `DATA/disk/LEGO` folders from the ISO (you want to merge the two directories).
+4) That's it! Enjoy playing LEGO Island on your Android device!
