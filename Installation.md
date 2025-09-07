@@ -221,7 +221,7 @@ Prerequisites:
 3) Game files
 
 Installation:
-1) Download and install `isle.apk` and open once.
+1) Download and install `app-debug.apk` and open once.
 2) Go to `Internal Storage/Android/data/org.legoisland.isle/files` either in the file explorer app or on PC
 3) Copy the `Lego` and `DATA/disk/LEGO` folders from the ISO (you want to merge the two directories).
 4) That's it! Enjoy playing LEGO Island on your Android device!
