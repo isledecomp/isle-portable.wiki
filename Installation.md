@@ -201,6 +201,8 @@ Config file can be accessed in `LocalAppData/LEGO Island/LocalState/isledecomp/i
 
 # iOS
 
+## Pre-built
+### Prerequisites
 Prerequisites:
 1) An iOS/iPadOS Device
 2) AltStore, Sideloadly or other kind of sideload program
@@ -212,6 +214,21 @@ Installation:
 3) Go to `isle`. Inside the folder, copy the `/Lego` and `/DATA/disk/LEGO` folders from the ISO. (you want to merge the two directories).
 4) That's it! Enjoy playing LEGO Island on your iDevice!
 You don't need to reinstall assets when update, but you do need to remove and regenerate(or edit) `isle.ini`.
+
+## Build from source
+### Prerequisites
+* A macOS system with XCode installed.
+* iOS platform support on XCode.
+
+The process for building `isle-portable` is much like that of a regular CMake project.
+```sh
+git clone --recursive https://github.com/isledecomp/isle-portable.git
+cd isle-portable
+cmake -S . -B build -G "Xcode" -DCMAKE_SYSTEM_NAME=iOS -DCMAKE_BUILD_TYPE=Release -DISLE_USE_DX5=false -DISLE_BUILD_CONFIG=false -DISLE_BUILD_ASSETS=false -DENABLE_CLANG_TIDY=false -DISLE_WERROR=true -DISLE_DEBUG=OFF -Werror=dev
+cmake --build build --verbose --config Release
+```
+
+After the build process is complete, follow along from step 1 in the instructions above.
 
 # Android
 
