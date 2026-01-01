@@ -149,6 +149,143 @@ Your SD card should have a tree like this:
 
 Open "LEGO Island" in the Homebrew Launcher to play the game.
 
+
+#Switch Port
+
+## Requirements
+
+- Device running **Atmosphère 1.10.1** and **Firmware 21.0.0**
+- Homebrew Menu launched via **Title Override ONLY**
+- Original **LEGO Island** game files  
+  - This guide assumes the original ISO has already been mounted or extracted on a PC
+
+> ⚠️ **IMPORTANT**
+>
+> This port **DOES NOT WORK** when launched via the Album.
+>
+> You **MUST** launch the Homebrew Menu using **Title Override (hold R + any installed game)**.
+
+---
+
+## Installation
+
+1. Copy `isle.nro` to:
+   ```
+   sd:/switch/
+   ```
+
+2. Create the following directory:
+   ```
+   sd:/switch/isle
+   ```
+
+3. From the mounted or extracted LEGO Island ISO, copy:
+   - `Lego`
+   - `DATA/disk/LEGO`
+
+   into:
+   ```
+   sd:/switch/isle
+   ```
+
+   Merge folders when prompted.
+
+4. Final required path:
+   ```
+   sd:/switch/isle/LEGO
+   ```
+
+---
+
+## SD Card Layout
+
+```
+switch
+├── isle
+│   └── LEGO
+│       ├── data
+│       │   ├── ACT1INF.DTA
+│       │   ├── ACT2INF.DTA
+│       │   ├── ACT3INF.DTA
+│       │   ├── BLDDINF.DTA
+│       │   ├── BLDHINF.DTA
+│       │   ├── BLDJINF.DTA
+│       │   ├── BLDRINF.DTA
+│       │   ├── GMAININF.DTA
+│       │   ├── HOSPINF.DTA
+│       │   ├── ICUBEINF.DTA
+│       │   ├── IELEVINF.DTA
+│       │   ├── IISLEINF.DTA
+│       │   ├── IMAININF.DTA
+│       │   ├── IREGINF.DTA
+│       │   ├── OBSTINF.DTA
+│       │   ├── PMAININF.DTA
+│       │   ├── RACCINF.DTA
+│       │   ├── RACJINF.DTA
+│       │   ├── testinf.dta
+│       │   └── WORLD.WDB
+│       └── Scripts
+│           ├── Act2
+│           │   └── ACT2MAIN.SI
+│           ├── Act3
+│           │   └── ACT3.SI
+│           ├── Build
+│           │   ├── COPTER.SI
+│           │   ├── DUNECAR.SI
+│           │   ├── JETSKI.SI
+│           │   └── RACECAR.SI
+│           ├── CREDITS.SI
+│           ├── Garage
+│           │   └── GARAGE.SI
+│           ├── Hospital
+│           │   └── HOSPITAL.SI
+│           ├── Infocntr
+│           │   ├── ELEVBOTT.SI
+│           │   ├── HISTBOOK.SI
+│           │   ├── INFODOOR.SI
+│           │   ├── INFOMAIN.SI
+│           │   ├── INFOSCOR.SI
+│           │   └── REGBOOK.SI
+│           ├── INTRO.SI
+│           ├── Isle
+│           │   ├── ISLE.SI
+│           │   ├── JUKEBOX.SI
+│           │   └── JUKEBOXW.SI
+│           ├── NOCD.SI
+│           ├── Police
+│           │   └── POLICE.SI
+│           ├── Race
+│           │   ├── CARRACE.SI
+│           │   ├── CARRACER.SI
+│           │   ├── JETRACE.SI
+│           │   └── JETRACER.SI
+│           └── SNDANIM.SI
+└── isle.nro
+
+14 directories, 47 files
+```
+
+---
+
+## Running the Game
+
+1. Hold **R**
+2. Launch **any installed game**
+3. Homebrew Menu will open (Title Override)
+4. Select **LEGO Island (isle.nro)**
+
+Launching via Album will result in a crash or black screen.
+
+---
+
+## Notes
+
+- Folder names are **case-sensitive**
+- `LEGO` directory **must be uppercase**
+- Album applet mode is **not supported**
+- Title Override is required for proper memory allocation
+
+
 # Xbox One/Series X|S
 
 Prerequisites:
