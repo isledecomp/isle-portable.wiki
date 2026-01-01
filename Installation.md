@@ -247,7 +247,8 @@ Running the Game:
 3. Homebrew Menu will open (Title Override)
 4. Select **LEGO Island (isle.nro)**
 
-Launching via Album will result in a crash or black screen.
+Notes:
+- Launching via Album will result in a crash or black screen.
 - Folder names are **case-sensitive**
 - `LEGO` directory **must be uppercase**
 - Album applet mode is **not supported**
