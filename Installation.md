@@ -258,9 +258,10 @@ Notes:
 # PlayStation Vita/PlayStation TV
 
 Prerequisites:
-1) VitaShell file manager
-2) A PC or file explorer app capable of connecting to USB, or FTP server. 
-3) Game files
+- Your device must be running the henkaku hack (see [vita.hacks.guide](https://vita.hacks.guide))
+- VitaShell or MolecularShell file manager
+- A PC or file explorer app capable of connecting to USB, or FTP server. 
+- Game files
 
 Installation:
 1) Open VitaShell press the SELECT button for file transfer mode, 
