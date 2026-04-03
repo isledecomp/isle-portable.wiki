@@ -258,17 +258,17 @@ Notes:
 # PlayStation Vita/PlayStation TV
 
 Prerequisites:
-    VitaShell file manager
-    A PC or file explorer app capable of connecting to USB, or FTP server. 
-    Game files
+1) VitaShell file manager
+2) A PC or file explorer app capable of connecting to USB, or FTP server. 
+3) Game files
 
 Installation:
-    Open VitaShell press the SELECT button for file transfer mode, 
-    Download isle-portable.vpk and copy it to anywhere on your memory card.
-    Copy the contents of the ``Lego`` folder on the original ISO or disc version, to ``ux0:/data/isledecomp``
-    Copy the contents of the ``Disk/LEGO`` folder on the original ISO or disc version, to ``ux0:/data/isledecomp/DATA/disk``
-    Inside VitaShell navigate to where you put isle-portable.vpk, and install it using the confirm button.
-    That's it! Enjoy playing LEGO Island on your PlayStation Vita!
+1) Open VitaShell press the SELECT button for file transfer mode, 
+2) Download isle-portable.vpk and copy it to anywhere on your memory card.
+3) Copy the contents of the ``Lego`` folder on the original ISO or disc version, to ``ux0:/data/isledecomp``
+4) Copy the contents of the ``Disk/LEGO`` folder on the original ISO or disc version, to ``ux0:/data/isledecomp/DATA/disk``
+5) Inside VitaShell navigate to where you put isle-portable.vpk, and install it using the confirm button.
+6) That's it! Enjoy playing LEGO Island on your PlayStation Vita!
 
 # Xbox One/Series X|S
 
