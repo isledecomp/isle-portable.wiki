@@ -1,4 +1,4 @@
-**[Download the HD texture pack](https://raw.githubusercontent.com/wiki/isledecomp/isle-portable/downloads/hd-textures.zip)** · 15.2 MiB ZIP · 87.4 MiB extracted
+**[Download the HD texture pack](https://raw.githubusercontent.com/wiki/isledecomp/isle-portable/downloads/hd-textures.zip)** · 14.4 MiB ZIP · 87.4 MiB extracted
 
 The pack replaces 114 textures used in *LEGO Island*, including the jukebox, character prints, signs, roads and terrain. The game keeps its original textures wherever the pack has no replacement.
 
