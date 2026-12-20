@@ -17,6 +17,10 @@
 8. Save your changes either with `Save and Exit` or `Save and Launch`.
 9. You can now run the game by simply executing `isle` (or `isle.exe`).
 
+### Optional graphics packs
+
+[HD textures](https://github.com/isledecomp/isle-portable/wiki/Texture-Pack-Support) sharpen the artwork on 3D models. [Widescreen backgrounds](https://github.com/isledecomp/isle-portable/wiki/Custom-Assets-Support) extend the artwork around rooms and menus. You can enable either or both in the **Extensions** tab of `isle-config`.
+
 ## Build from source
 
 ### Prerequisites
