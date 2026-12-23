@@ -62,15 +62,17 @@ docker run -p 6931:6931 \
 
 Open http://localhost:6931 in your browser to play the game.
 
-Please note that this setup is primarily intended for local play. If you intend to host this publically on the Internet, be sure to set up a web server ready for production (handling SSL etc).
+Please note that this setup is primarily intended for local play. If you intend to host this publicly on the Internet, be sure to set up a web server ready for production (handling SSL etc).
 
-Using HTTPS may be necessary even in a local network if the server is not accessed through `localhost`. [Here is an example](https://github.com/isledecomp/isle-portable/tree/master/docker/emscripten/ssl_example) using Docker Compose to set up the service together with a SSL-enabled reverse proxy. Make sure you **edit this file** to fill in the file paths for your ASSETS_PATH and also the path to `save-editor.bin`. Once ready, you can run:
+Using HTTPS is necessary even in a local network if the server is not accessed through `localhost`. [Here is an example](https://github.com/isledecomp/isle-portable/tree/master/docker/emscripten/ssl_example) using Docker Compose to set up the service together with an SSL-enabled reverse proxy. Make sure you **edit this file** to fill in the file paths for your ASSETS_PATH. Once ready, you can run:
 
 ```shell
 docker compose up
 ```
 
 This should allow you to open https://localhost:6932 in your browser. You may have to skip possible security warnings.
+
+For a more comprehensive guide (including setting up cool features, like HD Textures and multiplayer support), check out [the full docker guide](https://github.com/isledecomp/isle.pizza/blob/master/docs/docker_guide.md).
 
 # 3DS Family Port
 Prerequisites:
